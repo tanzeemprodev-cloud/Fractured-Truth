@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fractured Truth is an investigative podcast that puts beliefs on trial, follows the evidence, and questions the accepted story." />
+  <title>Fractured Truth | Think You Know The Truth?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=5" />
+  <link rel="icon" href="images/hero-bg.jpg" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Fractured Truth home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">
+          <strong>Fractured</strong>
+          <em>Truth</em>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <a href="#top">Home</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#mental-health">Avoidant Personality</a>
+        <a href="#host">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#support">Support</a>
+        <a href="#book">My Book</a>
+        <a class="btn btn-red nav-cta" href="#latest">Listen Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="images/hero-bg.jpg" alt="" />
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Investigative Podcast</p>
+          <h1>Fractured <span>Truth</span></h1>
+          <p class="hero-banner">Think You Know The Truth?</p>
+          <p class="hero-lead">
+            We put your beliefs on trial and follow the evidence wherever it leads.
+            <strong>No Sacred Cows. No Protected Beliefs.</strong>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-red" href="#latest">Start Here</a>
+            <a class="btn btn-ghost" href="#episodes">All Episodes</a>
+          </div>
+        </div>
+        <aside class="hero-host">
+          <img src="images/host.jpg" alt="Podcast host smiling in a studio portrait" />
+          <a class="host-chip" href="#host">Meet Your Host</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="listen-strip" aria-label="Listen on your favorite platform">
+      <div class="container listen-inner">
+        <p>Listen on</p>
+        <div class="platform-list">
+          <a href="https://podcasts.apple.com/" target="_blank" rel="noopener">Apple Podcasts</a>
+          <a href="https://open.spotify.com/" target="_blank" rel="noopener">Spotify</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.iheart.com/" target="_blank" rel="noopener">iHeartRadio</a>
+          <a href="https://music.amazon.com/" target="_blank" rel="noopener">Amazon Music</a>
+          <a href="https://pocketcasts.com/" target="_blank" rel="noopener">Pocket Casts</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="latest">
+      <div class="container split-feature">
+        <article class="feature-card">
+          <p class="ribbon">Latest Episode</p>
+          <div class="feature-body">
+            <img src="images/latest-episode.jpg" alt="Silhouette of a person sitting on a hill at sunrise" />
+            <div>
+              <p class="meta">Episode #1 · 42 min</p>
+              <h2>What If You’re Wrong?</h2>
+              <p>The opening trial. A simple question with uncomfortable consequences: what if the story you trust is already cracked?</p>
+              <button class="btn btn-red play-btn" type="button" data-audio="audio/episode-what-if-wrong.wav" data-title="Episode #1 — What If You’re Wrong?">
+                Listen Now
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card" id="featured">
+          <p class="ribbon">Featured Investigation</p>
+          <div class="feature-body">
+            <img src="images/ai-on-trial.jpg" alt="Humanoid robot seated in a courtroom witness stand" />
+            <div>
+              <p class="meta">Ongoing Investigation</p>
+              <h2>AI on Trial</h2>
+              <p>The claims, the evidence, and the questions nobody wants to ask. Follow the investigation as it unfolds.</p>
+              <button class="btn btn-red play-btn" type="button" data-audio="audio/featured-ai-on-trial.wav" data-title="Featured — AI on Trial">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="trials">
+      <div class="container">
+        <div class="section-head">
+          <p class="ribbon">Upcoming Trials</p>
+          <h2>Cases waiting to be opened</h2>
+        </div>
+
+        <div class="carousel" id="trialsCarousel">
+          <button class="carousel-btn prev" type="button" aria-label="Previous trial">‹</button>
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="trialsTrack">
+              <article class="trial-card">
+                <img src="images/trump-fracture.jpg?v=2" alt="American flag with a glowing fracture across it" />
+                <h3>The Trump Fracture</h3>
+                <p>Politics, loyalty, and the stories people refuse to re-examine.</p>
+                <a class="text-link" href="#submit">Follow this trial</a>
+              </article>
+              <article class="trial-card">
+                <img src="images/god-bully.jpg?v=2" alt="Cross silhouetted against a sunset" />
+                <h3>Is God a Bully?</h3>
+                <p>Faith, fear, and the questions that usually stay off the table.</p>
+                <a class="text-link" href="#submit">Follow this trial</a>
+              </article>
+              <article class="trial-card">
+                <img src="images/what-if-real.jpg?v=2" alt="Mysterious craft in a night sky above mountains" />
+                <h3>What If They’re Real?</h3>
+                <p>Sightings, secrecy, and the evidence that never quite settles.</p>
+                <a class="text-link" href="#submit">Follow this trial</a>
+              </article>
+              <article class="trial-card">
+                <img src="images/avoidant-fracture.jpg?v=2" alt="Person sitting alone by a window overlooking city lights" />
+                <h3>The Avoidant Fracture</h3>
+                <p>Isolation, identity, and the stories people use to stay unseen.</p>
+                <a class="text-link" href="#submit">Follow this trial</a>
+              </article>
+            </div>
+          </div>
+          <button class="carousel-btn next" type="button" aria-label="Next trial">›</button>
+        </div>
+        <div class="carousel-dots" id="trialsDots" aria-hidden="true"></div>
+        <div class="center-action">
+          <a class="btn btn-red" href="#episodes">View All Upcoming Trials</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="mental-health">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <p class="ribbon">Mental Health</p>
+            <h2>Never Give Up.</h2>
+          </div>
+          <p class="section-note">Honest conversations about isolation, identity, and the people who suffer in silence.</p>
+        </div>
+        <div class="media-grid two">
+          <article class="media-card">
+            <img src="images/mr-cellophane.jpg" alt="Person sitting alone on a park bench" />
+            <div>
+              <h3>Mr. Cellophane</h3>
+              <p>A life of being invisible.</p>
+              <a class="btn btn-red btn-sm" href="#episodes">Learn More</a>
+            </div>
+          </article>
+          <article class="media-card">
+            <img src="images/silent-ones.jpg" alt="Two people sitting apart at sunset" />
+            <div>
+              <h3>The Silent Ones</h3>
+              <p>The partner suffers too.</p>
+              <a class="btn btn-red btn-sm" href="#episodes">Learn More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="investigations">
+      <div class="container">
+        <div class="section-head">
+          <p class="ribbon">Other Investigations</p>
+          <h2>More fractures worth examining</h2>
+        </div>
+        <div class="media-grid two">
+          <article class="media-card">
+            <img src="images/at-the-movies.jpg" alt="Vintage film reel at sunset" />
+            <div>
+              <h3>At the Movies</h3>
+              <p>What the screen shows, and what it quietly leaves out.</p>
+              <a class="btn btn-red btn-sm" href="#episodes">Learn More</a>
+            </div>
+          </article>
+          <article class="media-card" id="what-the">
+            <img src="images/what-the.jpg" alt="Radio telescope against a sunset sky" />
+            <div>
+              <h3>WHAT THE?</h3>
+              <p>The stories that make you stop and ask the obvious question.</p>
+              <a class="btn btn-red btn-sm" href="#episodes">Learn More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="your-turn">
+      <div class="container">
+        <div class="section-head">
+          <p class="ribbon">Your Turn</p>
+          <h2>Step inside the investigation</h2>
+        </div>
+        <div class="turn-grid">
+          <article class="turn-card">
+            <img src="images/hidden-evidence.jpg?v=2" alt="Close-up of a human eye with digital reflections" />
+            <h3>The Hidden Evidence Room</h3>
+            <p>Every detail matters.</p>
+            <button class="btn btn-red btn-sm open-modal" type="button" data-modal="evidenceModal">Learn More</button>
+          </article>
+          <article class="turn-card" id="evidence">
+            <img src="images/examine-evidence.jpg?v=2" alt="Evidence folder, notes, and a magnifying glass" />
+            <h3>The Evidence Room</h3>
+            <p>Examine the facts for yourself.</p>
+            <button class="btn btn-red btn-sm open-modal" type="button" data-modal="evidenceModal">Learn More</button>
+          </article>
+          <article class="turn-card">
+            <img src="images/debate-room.jpg?v=2" alt="Silhouettes of people in a debate" />
+            <h3>The Debate Room</h3>
+            <p>Challenge our conclusions.</p>
+            <button class="btn btn-red btn-sm open-modal" type="button" data-modal="debateModal">Learn More</button>
+          </article>
+          <article class="turn-card" id="join">
+            <img src="images/join-team.jpg?v=2" alt="Podcast team smiling in a studio" />
+            <h3>Join Our Team</h3>
+            <p>Be part of the investigation.</p>
+            <button class="btn btn-red btn-sm open-modal" type="button" data-modal="guestModal">Learn More</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="submit">
+      <div class="container idea-grid">
+        <img src="images/submit-idea.jpg" alt="Notebook and magnifying glass on a desk" />
+        <div>
+          <p class="ribbon">Submit Your Idea</p>
+          <h2>What should we put on trial next?</h2>
+          <p>Is there something you’ve always questioned? Something you’ve been told is true that just doesn’t add up?</p>
+          <form class="stack-form" id="ideaForm" novalidate>
+            <label>
+              Your name
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              The question that doesn’t add up
+              <textarea name="idea" rows="6" required></textarea>
+            </label>
+            <button class="btn btn-red" type="submit">Submit Idea</button>
+            <p class="form-status" id="ideaStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="episodes">
+      <div class="container">
+        <div class="section-head">
+          <p class="ribbon">All Episodes</p>
+          <h2>Start anywhere. Question everything.</h2>
+        </div>
+        <div class="episode-list">
+          <article class="episode-row">
+            <img src="images/latest-episode.jpg" alt="" />
+            <div>
+              <p class="meta">Episode #1 · 42 min</p>
+              <h3>What If You’re Wrong?</h3>
+              <p>The first trial. Beliefs, evidence, and the courage to be wrong in public.</p>
+            </div>
+            <button class="btn btn-red btn-sm play-btn" type="button" data-audio="audio/episode-what-if-wrong.wav" data-title="Episode #1 — What If You’re Wrong?">Play</button>
+          </article>
+          <article class="episode-row">
+            <img src="images/ai-on-trial.jpg" alt="" />
+            <div>
+              <p class="meta">Featured · Ongoing</p>
+              <h3>AI on Trial</h3>
+              <p>An investigation that is still open, still contested, and still collecting evidence.</p>
+            </div>
+            <button class="btn btn-red btn-sm play-btn" type="button" data-audio="audio/featured-ai-on-trial.wav" data-title="Featured — AI on Trial">Play</button>
+          </article>
+          <article class="episode-row">
+            <img src="images/mr-cellophane.jpg" alt="" />
+            <div>
+              <p class="meta">Mental Health</p>
+              <h3>Mr. Cellophane</h3>
+              <p>A life of being invisible, and the cost of never being seen.</p>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="#mental-health">Details</a>
+          </article>
+          <article class="episode-row">
+            <img src="images/silent-ones.jpg" alt="" />
+            <div>
+              <p class="meta">Mental Health</p>
+              <h3>The Silent Ones</h3>
+              <p>When one person withdraws, the people who love them carry the silence too.</p>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="#mental-health">Details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="host">
+      <div class="container host-grid">
+        <img src="images/host.jpg" alt="Portrait of the Fractured Truth host" />
+        <div>
+          <p class="ribbon">Meet Your Host</p>
+          <h2>A guide through uncomfortable questions</h2>
+          <p>
+            Fractured Truth is hosted by someone who would rather test a belief than protect it.
+            Each episode follows the same rule: look at the evidence, name the fracture, and let the listener decide.
+          </p>
+          <p>
+            The show covers investigations, faith, culture, and mental health, including Avoidant Personality,
+            because hidden struggles deserve the same honesty as hidden facts.
+          </p>
+          <a class="btn btn-red" href="#contact">Contact the Host</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="book">
+      <div class="container book-grid">
+        <div>
+          <p class="ribbon">My Book</p>
+          <h2>The story behind the questions</h2>
+          <p>
+            A companion to the podcast: the personal fractures, the long recovery, and the decision to stop living by protected beliefs.
+          </p>
+          <a class="btn btn-red" href="#contact">Ask About the Book</a>
+        </div>
+        <img src="images/my-book.jpg" alt="Dark hardcover book with a glowing fracture line" />
+      </div>
+    </section>
+
+    <section class="section section-alt" id="support">
+      <div class="container support-grid">
+        <article>
+          <p class="ribbon">Giving Back</p>
+          <h2>Support that goes beyond the show</h2>
+          <p>
+            A portion of proceeds supports the Avoidant Personality Resource Center, a 501(c)(3)
+            dedicated to education, awareness, and recovery from Avoidant Personality.
+          </p>
+          <a class="btn btn-ghost" href="https://avoidantpersonalityacademy.org/" target="_blank" rel="noopener">Learn More About APRC</a>
+        </article>
+        <article class="aprc-card">
+          <img src="images/aprc-mark.jpg" alt="APRC symbol" />
+          <h3>APRC</h3>
+          <p>Avoidant Personality Resource Center</p>
+        </article>
+        <article>
+          <p class="ribbon">Support</p>
+          <h2>Keep the investigation independent</h2>
+          <p>Listener support keeps the research going, the episodes free, and the questions honest.</p>
+          <a class="btn btn-red" href="#contact">Support the Show</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="share-band">
+      <div class="container share-inner">
+        <p>Know someone who likes to question truth?</p>
+        <button class="btn btn-red" type="button" id="shareBtn">Share the Show</button>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="subscribe-bar">
+          <div>
+            <p class="ribbon">Stay Connected</p>
+            <h2>Get new trials in your inbox</h2>
+            <p>Updates on new episodes, upcoming investigations, and ways to get involved.</p>
+          </div>
+          <form class="inline-form" id="subscribeForm" novalidate>
+            <label class="sr-only" for="subscribeEmail">Your email address</label>
+            <input id="subscribeEmail" type="email" name="email" placeholder="Your email address" required />
+            <button class="btn btn-red" type="submit">Subscribe</button>
+          </form>
+          <p class="form-status" id="subscribeStatus" role="status"></p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-form-card">
+            <p class="ribbon">Contact</p>
+            <h2>Send a message</h2>
+            <form class="stack-form" id="contactForm" novalidate>
+              <label>
+                Name
+                <input type="text" name="name" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" required />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+              <button class="btn btn-red" type="submit">Send Message</button>
+              <p class="form-status" id="contactStatus" role="status"></p>
+            </form>
+          </div>
+          <div class="map-card">
+            <p class="ribbon">Find Us</p>
+            <h2>Studio location</h2>
+            <p>Questions, corrections, or guest ideas can also be sent through the form. The map marks the show’s home base.</p>
+            <iframe
+              title="Fractured Truth studio map"
+              src="https://maps.google.com/maps?q=Boise%2C%20Idaho&t=&z=11&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text"><strong>Fractured</strong><em>Truth</em></span>
+        </a>
+        <h3>Who We Are</h3>
+        <p>Fractured Truth is an investigative podcast dedicated to questioning long-held truths. Our goal isn’t to prove ourselves right, but to discover the truth.</p>
+      </div>
+      <div>
+        <h3>Listen On</h3>
+        <ul>
+          <li><a href="https://podcasts.apple.com/" target="_blank" rel="noopener">Apple Podcasts</a></li>
+          <li><a href="https://open.spotify.com/" target="_blank" rel="noopener">Spotify</a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.iheart.com/" target="_blank" rel="noopener">iHeartRadio</a></li>
+          <li><a href="https://music.amazon.com/" target="_blank" rel="noopener">Amazon Music</a></li>
+          <li><a href="https://pocketcasts.com/" target="_blank" rel="noopener">Pocket Casts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#episodes">Episodes</a></li>
+          <li><a href="#evidence">Evidence Room</a></li>
+          <li><a href="#investigations">At the Movies</a></li>
+          <li><a href="#mental-health">Mental Health</a></li>
+          <li><a href="#what-the">WHAT THE?</a></li>
+          <li><a href="#book">My Book</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get Involved</h3>
+        <ul>
+          <li><a href="#submit">Suggest an Investigation</a></li>
+          <li><a href="#guest" class="open-modal" data-modal="guestModal">Be a Guest</a></li>
+          <li><a href="#join">Join Our Team</a></li>
+          <li><a href="#support">Support the Show</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>About</h3>
+        <ul>
+          <li><a href="#host">Meet Your Host</a></li>
+          <li><a href="#host">Our Approach</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#contact">Corrections &amp; Accountability</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Fractured Truth LLC. All rights reserved.</p>
+      <p>
+        <a href="#contact">Privacy Policy</a>
+        <a href="#contact">Terms of Use</a>
+        <a href="#contact">Accessibility Statement</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="player" id="player" hidden>
+    <div class="player-inner">
+      <button class="player-toggle" id="playerToggle" type="button" aria-label="Play or pause">▶</button>
+      <div class="player-meta">
+        <strong id="playerTitle">Fractured Truth</strong>
+        <input id="playerSeek" type="range" min="0" max="100" value="0" aria-label="Seek audio" />
+      </div>
+      <span id="playerTime">0:00</span>
+      <button class="player-close" id="playerClose" type="button" aria-label="Close player">×</button>
+    </div>
+    <audio id="audioEl" preload="metadata"></audio>
+  </div>
+
+  <div class="modal" id="evidenceModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="evidenceTitle">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <h2 id="evidenceTitle">The Evidence Room</h2>
+      <p>Every claim on Fractured Truth has to survive contact with the facts. Use this room to review the questions, the sources, and the details that usually get skipped.</p>
+      <ul>
+        <li>What is being claimed?</li>
+        <li>What evidence actually supports it?</li>
+        <li>What would change your mind?</li>
+      </ul>
+      <a class="btn btn-red" href="#submit">Submit a missing detail</a>
+    </div>
+  </div>
+
+  <div class="modal" id="debateModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="debateTitle">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <h2 id="debateTitle">The Debate Room</h2>
+      <p>Disagree with a conclusion? Good. Send the strongest counterargument you have. The show gets sharper when listeners challenge it.</p>
+      <a class="btn btn-red" href="#contact">Challenge a conclusion</a>
+    </div>
+  </div>
+
+  <div class="modal" id="guestModal" hidden>
+    <div class="modal-card wide" role="dialog" aria-modal="true" aria-labelledby="guestTitle" id="guest">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <h2 id="guestTitle">Be My Guest</h2>
+      <p>I don’t care who you are. I care about the truth of your story, and whether you can sit with hard questions.</p>
+      <form class="stack-form" id="guestForm" novalidate>
+        <label>
+          Name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Why should this conversation happen?
+          <textarea name="why" rows="4" required></textarea>
+        </label>
+        <button class="btn btn-red" type="submit">Apply to Be a Guest</button>
+        <p class="form-status" id="guestStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
