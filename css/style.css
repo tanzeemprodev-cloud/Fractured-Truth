@@ -682,24 +682,36 @@ footer,
 
 .episode-list {
   display: grid;
-  gap: 14px;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
 }
 
 .episode-row {
   display: grid;
-  grid-template-columns: 120px 1fr auto;
-  gap: 16px;
-  align-items: center;
-  padding: 12px;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 14px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.episode-row:hover {
+  transform: translateY(-3px);
+  border-color: rgba(120, 170, 255, 0.38);
 }
 
 .episode-row img {
-  width: 120px;
+  width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
   object-position: center;
-  border-radius: 12px;
+  border-radius: 14px;
+}
+
+.episode-row .btn {
+  justify-self: start;
+  min-width: 120px;
 }
 
 .support-grid {
@@ -797,8 +809,22 @@ footer,
   margin-bottom: 22px;
 }
 
+.subscribe-bar .inline-form {
+  margin-top: 0;
+  align-self: center;
+}
+
 .subscribe-bar .form-status {
   grid-column: 1 / -1;
+  min-height: 0;
+}
+
+.subscribe-bar .form-status:empty {
+  display: none;
+}
+
+.subscribe-bar .form-status:not(:empty) {
+  min-height: 1.4em;
 }
 
 .contact-grid {
@@ -1010,17 +1036,6 @@ footer,
   .feature-body {
     grid-template-columns: 1fr;
   }
-
-  .episode-row {
-    grid-template-columns: 180px 1fr auto;
-    align-items: center;
-  }
-
-  .episode-row img {
-    width: 180px;
-    height: auto;
-    aspect-ratio: 16 / 10;
-  }
 }
 
 @media (max-width: 760px) {
@@ -1070,6 +1085,7 @@ footer,
   .turn-grid,
   .split-feature,
   .inline-form,
+  .episode-list,
   .episode-row,
   .subscribe-bar {
     grid-template-columns: 1fr;
@@ -1083,6 +1099,7 @@ footer,
 
   .episode-row .btn {
     width: 100%;
+    justify-self: stretch;
   }
 
   .idea-grid img {
