@@ -694,7 +694,11 @@ footer,
 }
 
 .episode-row img {
-  height: 84px;
+  width: 120px;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center;
   border-radius: 12px;
 }
 
@@ -1006,6 +1010,17 @@ footer,
   .feature-body {
     grid-template-columns: 1fr;
   }
+
+  .episode-row {
+    grid-template-columns: 180px 1fr auto;
+    align-items: center;
+  }
+
+  .episode-row img {
+    width: 180px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1058,6 +1073,16 @@ footer,
   .episode-row,
   .subscribe-bar {
     grid-template-columns: 1fr;
+  }
+
+  .episode-row img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .episode-row .btn {
+    width: 100%;
   }
 
   .idea-grid img {
